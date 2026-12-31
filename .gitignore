@@ -5,8 +5,9 @@ DerivedData/
 *.hmap
 *.ipa
 *.xcuserstate
-project.xcworkspace/
 xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
 
 # Swift Package Manager
 #
