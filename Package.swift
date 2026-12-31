@@ -7,13 +7,13 @@ let package = Package(
         .iOS(.v17)
     ],
     products: [
-        .library(
+        .executable(
             name: "Voyage",
             targets: ["Voyage"]
         ),
     ],
     targets: [
-        .target(
+        .executableTarget(
             name: "Voyage",
             path: "Sources"
         ),
